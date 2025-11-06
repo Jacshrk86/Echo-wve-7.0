@@ -1,0 +1,47 @@
+import type { VoiceOption, LanguageOption } from './types';
+
+export const VOICES = [
+    { name: 'zubenelgenubi', displayName: 'Zuben - Conversational Male', nature: 'A friendly, mid-range male voice, great for podcasts and conversations.', gender: 'Male' },
+    { name: 'zephyr', displayName: 'Zephyr - Calm Narrator', nature: 'A gentle and soothing voice, perfect for audiobooks and meditation.', gender: 'Male' },
+    { name: 'vindemiatrix', displayName: 'Vindemiatrix - Crisp Announcer', nature: 'A clear, professional female voice, excellent for formal announcements.', gender: 'Female' },
+    { name: 'umbriel', displayName: 'Umbriel - Deep Storyteller', nature: 'A deep, resonant voice with a mysterious tone, ideal for dramatic stories.', gender: 'Male' },
+    { name: 'sulafat', displayName: 'Sulafat - Warm Host', nature: 'A welcoming and warm voice, perfect for hosting and commercials.', gender: 'Female' },
+    { name: 'schedar', displayName: 'Schedar - Authoritative Female', nature: 'A strong, confident female voice, suitable for tutorials and presentations.', gender: 'Female' },
+    { name: 'sadaltager', displayName: 'Sadaltager - Energetic Presenter', nature: 'An upbeat and engaging voice, great for explainer videos and ads.', gender: 'Male' },
+    { name: 'sadachbia', displayName: 'Sadachbia - Soft & Gentle', nature: 'A soft-spoken and gentle voice, ideal for calming content.', gender: 'Female' },
+    { name: 'rasalgethi', displayName: 'Rasalgethi - Old Wise Man', nature: 'A deep, gravelly voice of an elder, perfect for storytelling.', gender: 'Male' },
+    { name: 'pulcherrima', displayName: 'Pulcherrima - Melodic Singer', nature: 'A melodic and smooth voice with a lyrical quality.', gender: 'Female' },
+    { name: 'puck', displayName: 'Puck - Energetic Youth', nature: 'A lively and youthful voice, full of energy and excitement.', gender: 'Male' },
+    { name: 'orus', displayName: 'Orus - Formal Narrator', nature: 'A clear, formal voice with a neutral accent, ideal for documentaries.', gender: 'Male' },
+    { name: 'leda', displayName: 'Leda - Graceful & Clear', nature: 'An elegant and articulate voice, suitable for sophisticated content.', gender: 'Female' },
+    { name: 'laomedeia', displayName: 'Laomedeia - Upbeat & Friendly', nature: 'A cheerful and approachable female voice, great for customer service.', gender: 'Female' },
+    { name: 'kore', displayName: 'Kore - Professional & Crisp', nature: 'A professional and articulate voice, ideal for corporate use.', gender: 'Female' },
+    { name: 'iapetus', displayName: 'Iapetus - Grand & Epic', nature: 'A powerful, booming voice for epic trailers and narrations.', gender: 'Male' },
+    { name: 'gacrux', displayName: 'Gacrux - Mature & Trustworthy', nature: 'A mature, reliable voice that inspires confidence.', gender: 'Male' },
+    { name: 'fenrir', displayName: 'Fenrir - Authoritative Announcer', nature: 'A deep, strong, and resonant voice, suitable for formal announcements and trailers.', gender: 'Male' },
+    { name: 'erinome', displayName: 'Erinome - Expressive Storyteller', nature: 'A voice with a wide emotional range, perfect for character acting.', gender: 'Female' },
+    { name: 'enceladus', displayName: 'Enceladus - Bright & Cheerful', nature: 'A bright, optimistic voice that brings a smile.', gender: 'Neutral' },
+    { name: 'despina', displayName: 'Despina - Clear & Direct', nature: 'A direct and easy-to-understand voice, great for instructions.', gender: 'Female' },
+    { name: 'charon', displayName: 'Charon - Deep & Soothing', nature: 'A low-pitched, calming voice, ideal for relaxation guides.', gender: 'Male' },
+    { name: 'callirrhoe', displayName: 'Callirrhoe - Youthful & Sweet', nature: 'A young, sweet voice, suitable for animation and children\'s content.', gender: 'Female' },
+    { name: 'autonoe', displayName: 'Autonoe - Professional & Warm', nature: 'A balanced professional voice with a touch of warmth.', gender: 'Female' },
+    { name: 'aoede', displayName: 'Aoede - Light & Airy', nature: 'A light, ethereal voice, perfect for poetic readings.', gender: 'Female' },
+    { name: 'alnilam', displayName: 'Alnilam - Confident & Bold', nature: 'A bold, confident voice that commands attention.', gender: 'Male' },
+    { name: 'algieba', displayName: 'Algieba - Friendly Guide', nature: 'A helpful and friendly voice, perfect for guided tours.', gender: 'Male' },
+    { name: 'algenib', displayName: 'Algenib - Sharp & Articulate', nature: 'A sharp and precise voice, ideal for technical explanations.', gender: 'Male' },
+    { name: 'achird', displayName: 'Achird - Warm & Gentle', nature: 'A warm, approachable voice with a gentle tone.', gender: 'Female' },
+    { name: 'achernar', displayName: 'Achernar - Neutral & Clear', nature: 'A neutral, standard voice, versatile for many applications.', gender: 'Neutral' },
+].sort((a, b) => a.displayName.localeCompare(b.displayName));
+
+
+export const LANGUAGES: LanguageOption[] = [
+    { code: 'en-US', displayName: 'English (US)' },
+    { code: 'en-GB', displayName: 'English (UK)' },
+    { code: 'es-ES', displayName: 'Spanish' },
+    { code: 'fr-FR', displayName: 'French' },
+    { code: 'de-DE', displayName: 'German' },
+    { code: 'it-IT', displayName: 'Italian' },
+    { code: 'ja-JP', displayName: 'Japanese' },
+    { code: 'ko-KR', displayName: 'Korean' },
+    { code: 'pt-BR', displayName: 'Portuguese' },
+];
